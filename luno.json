@@ -1,0 +1,36 @@
+{
+  "name": "CyberSteamPunk",
+  "version": "2.0.0",
+  "description": "Steampunk-Cyberpunk Gaudí/Seuss/Art-Deco Espresso & Milkshake Contraption with Nixie Tubes, Steam & Analog Audio",
+  "type": "luno-web-app",
+  "mainClass": "CyberSteamPunk",
+  "entrypoint": {
+    "file": "CyberSteamPunk.js",
+    "class": "CyberSteamPunk",
+    "method": "run"
+  },
+  "main": [
+    "EspressoMachine.js",
+    "CyberSteamPunk.js"
+  ],
+  "slices": {
+    "viewer": {
+      "files": [
+        "EspressoMachine.js",
+        "CyberSteamPunk.js"
+      ],
+      "description": "Steampunk-Cyberpunk Coffee & Milkshake Contraption slice (mountInto / buildInto)"
+    }
+  },
+  "library": [
+    "DomBasics.js",
+    "UITools.js",
+    "ThreeJSLoader.js"
+  ],
+  "styles": [
+    "basic3d.css"
+  ],
+  "processedCountSinceCheckpoint": 0,
+  "lastCheckpointTime": "2026-12-02T09:30:00.000Z",
+  "pendingCheckpointDescription": "Built EspressoMachine steampunk-cyberpunk coffee & milkshake contraption"
+}
